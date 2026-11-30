@@ -1,12 +1,13 @@
 ## 🐧 JMS Message Sender
 
+![GitHub Repo stars](https://img.shields.io/github/stars/zappee/jms-message-sender?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/jms-message-sender)
 ![GitHub Issues](https://img.shields.io/github/issues/zappee/jms-message-sender)
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/jms-message-sender)
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/jms-message-sender/) ⭐⭐
 
-![GitHub Repo stars](https://img.shields.io/github/stars/zappee/jms-message-sender?style=flat)
+<a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ### 1) Overview
 The **JMS Message Sender** is a flexible, lightweight Java command-line interface (CLI) utility designed to transmit text payloads to Java Message Service (JMS) queues or topics.
