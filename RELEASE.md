@@ -7,7 +7,6 @@ All notable changes to this project are documented in this file.
 #### Changed
 - `README.md` documentation update.
 
-
 ## [0.2.1] - 02/Jan/2023
 
 #### Added
@@ -15,7 +14,6 @@ All notable changes to this project are documented in this file.
 
 #### Changed
 - Resolved a broken file path definition inside the Maven helper Bash script.
-
 
 ## [0.2.0] - 06/Jun/2021
 
@@ -27,7 +25,6 @@ All notable changes to this project are documented in this file.
 
 #### Fix
 - Resolved a character formatting bug where terminal output text failed to render properly on Windows Command Prompt sessions.
-
 
 ## [0.1.0] - 01/Jan/2021
 #### Added
